@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../conectacria/conectacria"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive"
+	}
+}

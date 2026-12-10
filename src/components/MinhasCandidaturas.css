@@ -1,0 +1,204 @@
+
+.minhas-page {
+  min-height: 100vh;
+  background: #f1f1e8;
+  padding: 35px 7%;
+  color: #171717;
+}
+
+.minhas-header {
+  max-width: 1050px;
+  margin: 0 auto 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.minhas-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #171717;
+  text-decoration: none;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.minhas-logo strong {
+  background: #171717;
+  color: #c7ff38;
+  padding: 12px;
+  transform: rotate(-5deg);
+  font-size: 22px;
+}
+
+.minhas-voltar {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.minhas-intro,
+.minhas-conteudo {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.minhas-intro > span {
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.minhas-intro h1 {
+  font-size: clamp(38px, 6vw, 58px);
+  margin: 18px 0;
+  line-height: 1.05;
+}
+
+.minhas-intro h1 strong {
+  color: #9870ed;
+}
+
+.minhas-intro > p {
+  color: #666;
+  line-height: 1.7;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.minhas-resumo {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.minhas-resumo strong {
+  color: #171717;
+  font-size: 25px;
+  margin-right: 5px;
+}
+
+.minha-candidatura {
+  background: #fffefa;
+  border: 1px solid #deded5;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 18px;
+}
+
+.minha-candidatura-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.minha-candidatura h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.minha-candidatura-topo p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+}
+
+.status-candidatura {
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 12px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.status-pendente {
+  background: #fff1d6;
+  color: #916000;
+}
+
+.status-analise {
+  background: #e9e3ff;
+  color: #6847b5;
+}
+
+.status-aprovada {
+  background: #dff5e5;
+  color: #23763d;
+}
+
+.status-rejeitada {
+  background: #ffe4e4;
+  color: #a33333;
+}
+
+.minha-candidatura-detalhes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+  color: #777;
+  font-size: 13px;
+}
+
+.minha-status-info {
+  background: #f1edff;
+  border-left: 3px solid #9870ed;
+  padding: 12px;
+  margin: 18px 0 0;
+  font-size: 13px;
+}
+
+.minhas-vazio {
+  background: #fffefa;
+  border: 1px solid #deded5;
+  border-radius: 8px;
+  padding: 35px;
+}
+
+.minhas-vazio h2 {
+  font-size: 24px;
+}
+
+.minhas-vazio p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.minhas-botao {
+  display: inline-block;
+  background: #171717;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  margin-top: 15px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.minhas-mensagem {
+  background: white;
+  padding: 20px;
+  border-left: 3px solid #9870ed;
+}
+
+@media (max-width: 600px) {
+  .minhas-page {
+    padding: 25px 18px;
+  }
+
+  .minhas-header {
+    margin-bottom: 50px;
+  }
+
+  .minha-candidatura-topo {
+    flex-direction: column;
+  }
+
+  .minhas-vazio {
+    padding: 22px;
+  }
+}

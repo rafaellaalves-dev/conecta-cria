@@ -1,0 +1,427 @@
+
+/* =========================================
+   SOBRE O CONECTA CRIA
+   IDENTIDADE: PRETO + VERDE-LIMÃO + BEGE
+========================================= */
+
+.about-conecta {
+  background: #f2f1e9;
+  color: #171717;
+  padding: 100px 24px;
+  overflow: hidden;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* TÍTULO */
+
+.about-heading {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 75px;
+}
+
+.about-label {
+  display: inline-block;
+  padding: 9px 13px;
+  background: #d5ff35;
+  color: #171717;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-heading h2 {
+  color: #171717;
+  font-size: clamp(32px, 5vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 22px 0;
+  font-weight: 850;
+}
+
+.about-heading h2 span {
+  background: #d5ff35;
+  color: #171717;
+  padding: 0 7px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.about-heading > p {
+  color: #66645e;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* APRESENTAÇÃO DA CRIADORA */
+
+.founder-introduction {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 65px;
+  max-width: 1050px;
+  margin: 0 auto 90px;
+}
+
+.founder-image {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  justify-self: center;
+  padding: 10px;
+  background: #d5ff35;
+  box-shadow: 9px 9px 0 #171717;
+  transform: rotate(-1deg);
+}
+
+.founder-image img {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  object-position: center 25%;
+  filter: none;
+}
+
+.founder-image-tag {
+  position: absolute;
+  left: 0;
+  bottom: 25px;
+  padding: 12px 16px;
+  background: #171717;
+  color: #d5ff35;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.founder-description {
+  padding: 15px 0;
+}
+
+.about-number {
+  color: #171717;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.founder-description h3 {
+  color: #171717;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 18px 0 24px;
+}
+
+.founder-description h3 span {
+  background: #d5ff35;
+  padding: 0 5px;
+}
+
+.founder-description > p {
+  color: #66645e;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 15px;
+}
+
+.founder-signature {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 28px;
+  padding-left: 17px;
+  border-left: 4px solid #d5ff35;
+}
+
+.founder-signature span {
+  color: #77746b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.founder-signature strong {
+  color: #171717;
+  font-size: 22px;
+}
+
+/* PROBLEMA E SOLUÇÃO */
+
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 45px;
+  padding: 55px 0;
+  border-top: 1px solid #d2d0c5;
+  border-bottom: 1px solid #d2d0c5;
+}
+
+.about-text-block {
+  padding-left: 23px;
+  border-left: 4px solid #d5ff35;
+}
+
+.about-text-block h3 {
+  color: #171717;
+  font-size: 25px;
+  line-height: 1.3;
+  letter-spacing: -0.6px;
+  margin: 15px 0;
+}
+
+.about-text-block p {
+  color: #66645e;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 13px;
+}
+
+/* PROPÓSITO */
+
+.about-purpose {
+  margin-top: 85px;
+  padding: 55px;
+  background: #e7e6dc;
+  border: 1px solid #d2d0c5;
+}
+
+.about-purpose > h3 {
+  color: #171717;
+  font-size: clamp(25px, 4vw, 35px);
+  line-height: 1.25;
+  max-width: 700px;
+  margin: 15px 0 38px;
+}
+
+.about-purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-purpose-grid article {
+  background: #f8f7f0;
+  border: 1px solid #d8d6cc;
+  padding: 28px 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-purpose-grid article:hover {
+  transform: translateY(-5px);
+  box-shadow: 5px 5px 0 #d5ff35;
+}
+
+.about-purpose-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #d5ff35;
+  color: #171717;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.about-purpose-grid h4 {
+  color: #171717;
+  font-size: 18px;
+  margin: 17px 0 9px;
+}
+
+.about-purpose-grid p {
+  color: #66645e;
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* ODS 8 */
+
+.about-ods {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 55px;
+  padding: 38px;
+  background: #171717;
+  color: white;
+  border-bottom: 7px solid #d5ff35;
+}
+
+.about-ods-number {
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #d5ff35;
+  color: #171717;
+}
+
+.about-ods-number strong {
+  font-size: 55px;
+  line-height: 1;
+}
+
+.about-ods-number span {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-ods-content > span {
+  color: #d5ff35;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.about-ods-content h3 {
+  color: #fff;
+  font-size: 25px;
+  margin: 9px 0 12px;
+}
+
+.about-ods-content p {
+  color: #d0d0c8;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+/* IMPACTO */
+
+.about-impact {
+  max-width: 850px;
+  margin: 85px auto;
+  text-align: center;
+}
+
+.about-impact h3 {
+  color: #171717;
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.2;
+  margin: 18px 0;
+  letter-spacing: -1px;
+}
+
+.about-impact p {
+  color: #66645e;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 15px;
+}
+
+/* FRASE FINAL */
+
+.about-ending {
+  padding: 65px 25px;
+  text-align: center;
+  background: #d5ff35;
+  color: #171717;
+  border: 1px solid #171717;
+  box-shadow: 8px 8px 0 #171717;
+}
+
+.about-ending > span {
+  color: #424239;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.about-ending h3 {
+  color: #171717;
+  font-size: clamp(28px, 4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin: 20px 0;
+}
+
+.about-ending p {
+  color: #424239;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+  .founder-introduction {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 30px;
+  }
+
+  .founder-image img {
+    height: 390px;
+  }
+
+  .about-purpose-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-conecta {
+    padding: 70px 17px;
+  }
+
+  .about-heading {
+    margin-bottom: 45px;
+  }
+
+  .founder-introduction {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-bottom: 65px;
+  }
+
+  .founder-image {
+    max-width: 340px;
+  }
+
+  .founder-image img {
+    height: 420px;
+  }
+
+  .founder-description {
+    padding: 0;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 0;
+  }
+
+  .about-purpose {
+    margin-top: 60px;
+    padding: 28px 18px;
+  }
+
+  .about-ods {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 27px;
+  }
+
+  .about-impact {
+    margin: 65px auto;
+  }
+
+  .about-ending {
+    padding: 45px 18px;
+  }
+}

@@ -1,0 +1,178 @@
+
+.talentos-page {
+  min-height: 100vh;
+  background: #f1f1e8;
+  padding: 35px 7%;
+  color: #171717;
+}
+
+.talentos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto 75px;
+}
+
+.talentos-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #171717;
+  text-decoration: none;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.talentos-logo strong {
+  background: #171717;
+  color: #c7ff38;
+  padding: 12px;
+  transform: rotate(-5deg);
+  font-size: 22px;
+}
+
+.talentos-voltar {
+  background-color: #4f691b;
+  text-decoration: none;
+  font-size: 19px;
+  width: 95px;
+  border-radius: 4px;
+  border: none;
+  color: white;
+}
+
+.talentos-intro,
+.talentos-lista {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.talentos-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.talentos-intro h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.05;
+  margin: 18px 0;
+}
+
+.talentos-intro h1 span {
+  color: #9870ed;
+}
+
+.talentos-intro p {
+  color: #666;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.talentos-busca {
+  width: 100%;
+  max-width: 600px;
+  padding: 17px;
+  margin: 25px 0 45px;
+  border: 1px solid #d8d8cf;
+  border-radius: 5px;
+  background: white;
+  font-size: 14px;
+}
+
+.talento-card {
+  background: #fffefa;
+  border: 1px solid #deded5;
+  border-radius: 9px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.talento-card-topo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.talento-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #c7ff38;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.talento-card h2 {
+  font-size: 19px;
+  margin: 0 0 5px;
+}
+
+.talento-card-topo span {
+  color: #777;
+  font-size: 13px;
+}
+
+.talento-conteudo h3 {
+  font-size: 13px;
+  margin: 22px 0 8px;
+}
+
+.talento-conteudo p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.talento-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.talento-tags span {
+  background: #f0eaff;
+  color: #7251bb;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 12px;
+}
+
+.talento-portfolio {
+  display: inline-block;
+  margin-top: 20px;
+  color: #7654c7;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.talentos-erro,
+.talentos-vazio {
+  padding: 20px;
+  background: white;
+  border-left: 3px solid #9870ed;
+}
+
+@media (max-width: 600px) {
+  .talentos-page {
+    padding: 25px 18px;
+  }
+
+  .talentos-header {
+    margin-bottom: 50px;
+  }
+
+  .talentos-intro h1 {
+    font-size: 38px;
+  }
+
+  .talento-card {
+    padding: 18px;
+  }
+}
