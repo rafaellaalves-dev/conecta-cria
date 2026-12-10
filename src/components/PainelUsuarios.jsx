@@ -1,9 +1,8 @@
-
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import './Painel.css'
 
-const API = 'http://localhost:8080/api/usuarios'
+const API = `${import.meta.env.VITE_API_URL}/api/usuarios`
 
 const inicial = {
   nome: '',

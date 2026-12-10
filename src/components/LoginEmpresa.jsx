@@ -1,6 +1,7 @@
-
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+
+const API_URL = import.meta.env.VITE_API_URL
 
 function LoginEmpresa() {
   const [email, setEmail] = useState('')
@@ -18,7 +19,7 @@ function LoginEmpresa() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/usuarios/login',
+        `${API_URL}/api/usuarios/login`,
         {
           method: 'POST',
           headers: {

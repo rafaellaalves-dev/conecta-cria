@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react'
 import {
   BrowserRouter,
@@ -28,6 +27,7 @@ import Talentos from './components/Talentos'
 
 import './App.css'
 
+const API_URL = import.meta.env.VITE_API_URL
 
 function Home() {
   const [jobs, setJobs] = useState([])
@@ -38,7 +38,7 @@ function Home() {
     async function carregarVagas() {
       try {
         const response = await fetch(
-          'http://localhost:8080/api/vagas'
+          `${API_URL}/api/vagas`
         )
 
         if (!response.ok) {
@@ -134,7 +134,6 @@ function Home() {
     </>
   )
 }
-
 
 function App() {
   return (

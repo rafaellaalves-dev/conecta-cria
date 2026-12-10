@@ -1,8 +1,7 @@
-
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
-const API = 'http://localhost:8080/api/perfis'
+const API = `${import.meta.env.VITE_API_URL}/api/perfis`
 
 const formularioInicial = {
   apresentacao: '',

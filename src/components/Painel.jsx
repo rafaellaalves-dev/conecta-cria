@@ -1,9 +1,8 @@
-
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Painel.css'
 
-const API = 'http://localhost:8080/api/vagas'
+const API = `${import.meta.env.VITE_API_URL}/api/vagas`
 
 function Painel() {
   const navigate = useNavigate()

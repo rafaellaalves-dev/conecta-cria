@@ -1,7 +1,8 @@
-
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Talentos.css'
+
+const API = `${import.meta.env.VITE_API_URL}/api/perfis`
 
 function Talentos() {
   const navigate = useNavigate()
@@ -32,9 +33,7 @@ function Talentos() {
 
     async function carregarPerfis() {
       try {
-        const resposta = await fetch(
-          'http://localhost:8080/api/perfis'
-        )
+        const resposta = await fetch(API)
 
         if (!resposta.ok) {
           throw new Error('Não foi possível carregar os talentos.')
@@ -83,13 +82,13 @@ function Talentos() {
 
         <nav className="talentos-navegacao">
           <Link to="/painel">
-            Meu painel 
+            Meu painel
           </Link>
           <br></br>
           <Link to="/candidaturas">
             Candidaturas
           </Link>
-         <br></br>
+          <br></br>
           <button
             type="button"
             className="talentos-voltar"

@@ -1,9 +1,8 @@
-
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Painel.css'
 
-const API_CANDIDATURAS = 'http://localhost:8080/api/candidaturas'
+const API_CANDIDATURAS = `${import.meta.env.VITE_API_URL}/api/candidaturas`
 
 function PainelCandidaturas() {
   const navigate = useNavigate()
@@ -27,6 +26,7 @@ function PainelCandidaturas() {
 
     if (!usuarioSalvo?.id || usuarioSalvo.tipo !== 'EMPRESA') {
       navigate('/login', { replace: true })
+      setCarregando(false)
       return
     }
 
@@ -110,7 +110,6 @@ function PainelCandidaturas() {
     <main className="painel-page">
       <header className="painel-header">
 
-        {/* Logo apenas visual, sem link ou ação */}
         <div
           className="painel-logo"
           aria-label="Conecta Cria"
@@ -125,7 +124,9 @@ function PainelCandidaturas() {
       </header>
 
       <section className="painel-conteudo">
-        <span className="painel-etiqueta">ÁREA DA EMPRESA</span>
+        <span className="painel-etiqueta">
+          ÁREA DA EMPRESA
+        </span>
 
         <h1>
           Candidaturas<span>.</span>

@@ -1,7 +1,8 @@
-
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './MinhasCandidaturas.css'
+
+const API = `${import.meta.env.VITE_API_URL}/api/candidaturas`
 
 function MinhasCandidaturas() {
   const navigate = useNavigate()
@@ -24,12 +25,13 @@ function MinhasCandidaturas() {
 
       if (!usuario?.id || usuario.tipo !== 'CANDIDATO') {
         navigate('/login', { replace: true })
+        setCarregando(false)
         return
       }
 
       try {
         const resposta = await fetch(
-          `http://localhost:8080/api/candidaturas/usuario/${usuario.id}`
+          `${API}/usuario/${usuario.id}`
         )
 
         if (!resposta.ok) {

@@ -1,7 +1,8 @@
-
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import JobCard from './JobCard'
+
+const API_URL = import.meta.env.VITE_API_URL
 
 function JobsSection({ jobs }) {
   const navigate = useNavigate()
@@ -81,7 +82,7 @@ function JobsSection({ jobs }) {
     try {
       // Primeiro, verifica se a pessoa já se candidatou.
       const consulta = await fetch(
-        'http://localhost:8080/api/candidaturas'
+        `${API_URL}/api/candidaturas`
       )
 
       if (!consulta.ok) {
@@ -113,7 +114,7 @@ function JobsSection({ jobs }) {
 
       // Registra a candidatura no banco de dados.
       const resposta = await fetch(
-        'http://localhost:8080/api/candidaturas',
+        `${API_URL}/api/candidaturas`,
         {
           method: 'POST',
           headers: {

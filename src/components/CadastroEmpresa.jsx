@@ -1,6 +1,7 @@
-
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+
+const API_URL = import.meta.env.VITE_API_URL
 
 function CadastroEmpresa() {
   const [name, setName] = useState('')
@@ -29,7 +30,7 @@ function CadastroEmpresa() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/usuarios',
+        `${API_URL}/api/usuarios`,
         {
           method: 'POST',
           headers: {
