@@ -2,6 +2,10 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
+const API_URL = import.meta.env.VITE_API_URL
+
+console.log('URL DA API:', API_URL)
+
 function Login() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -17,8 +21,12 @@ function Login() {
     setLoading(true)
 
     try {
+      if (!API_URL) {
+        throw new Error('Endereço da API não configurado.')
+      }
+
       const response = await fetch(
-        'http://localhost:8080/api/usuarios/login',
+        `${API_URL}/api/usuarios/login`,
         {
           method: 'POST',
           headers: {
@@ -39,7 +47,6 @@ function Login() {
         )
       }
 
-      // Este acesso é exclusivo para candidatos
       if (dados.tipo !== 'CANDIDATO') {
         throw new Error(
           'Esta conta pertence a uma empresa. Utilize o login exclusivo para empresas.'
